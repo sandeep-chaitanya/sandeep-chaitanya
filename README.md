@@ -3,7 +3,7 @@
 Co-Founder of [Pxin.in](https://pxin.in/cofounder-sandeep-chaitanya/), the screen privacy brand that helps organisations protect confidential information on laptops and monitors, so people seated nearby or walking past can't read what's on screen. Trusted by 1500+ MNCs and 80,000+ users.
 
 ## Awards and recognition
-- Cash Prize, IIM Kozhikode national conference on rural marketing, 2009
+- IIM Kozhikode National Award winner, 2009
 - Top 10 Indian Business Leaders in China 2022, CEO Insights (Editor's Choice)
 - Outlook Business Nation Builders Award, Excellence in Digital Wellness and Privacy Technology
 - Sino Group award (2016) for outstanding contribution to the company's growth (Meetsocial, part of Sino Group)
